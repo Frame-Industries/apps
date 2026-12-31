@@ -2,7 +2,10 @@
   "title": "Your Game Name",
   "version": "1.0.0",
   "developer": "Your Studio",
-  "platforms": ["Windows", "VR"],
+  "platforms": [
+    "Windows",
+    "VR"
+  ],
   "format": "EXE",
   "category": "Adventure",
   "downloadUrl": "",
@@ -12,5 +15,9 @@
   "icon": "icon.svg",
   "banner": "images/banner.svg",
   "summary": "A short hook that makes players curious.",
-  "tags": ["adventure", "action"]
+  "tags": [
+    "adventure",
+    "action"
+  ],
+  "downloadFile": ""
 }
