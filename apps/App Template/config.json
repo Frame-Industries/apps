@@ -1,0 +1,15 @@
+{
+  "title": "Your App Name",
+  "version": "1.0.0",
+  "developer": "Frame Industries",
+  "platforms": ["Android"],
+  "format": "APK",
+  "category": "Utility",
+  "downloadUrl": "",
+  "featured": false,
+  "template": true,
+  "icon": "icon.svg",
+  "banner": "images/banner.svg",
+  "summary": "A short introduction to your app.",
+  "tags": ["utility", "android"]
+}
