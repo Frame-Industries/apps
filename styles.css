@@ -10,3 +10,9 @@ main{max-width:1280px;margin:auto;padding-bottom:calc(110px + env(safe-area-inse
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 .hero-empty{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#66748a;background:radial-gradient(ellipse at 30% 25%,#e0e5fa,transparent 55%),linear-gradient(145deg,#e7eefb,#e0f3f3);font-size:14px}.hero-empty i{font-size:34px;color:#7587ad}.hero-slider{border-radius:0 0 24px 24px}.hero-slide:focus-visible{outline-offset:-5px}
+
+/* Prevent browser tap flashes and accidental selection on controls; keep text selectable. */
+button,a,[role="button"],.product-row,.hero-slide,.site-brand{-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+button:focus:not(:focus-visible),a:focus:not(:focus-visible){outline:none}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #43a9ce;outline-offset:3px}
+input,textarea,[contenteditable="true"]{-webkit-user-select:text;user-select:text}
