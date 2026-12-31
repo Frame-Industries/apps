@@ -1,4 +1,4 @@
-# LTC Central chat over wifi
+# LTC Chat over wifi
 
 Chat with your family for free over Wi-Fi, create groups, use a pager feature, and quickly share files and text.
 
