@@ -1,11 +1,11 @@
 'use strict';
-const FILES_API='https://api.github.com/repos/MHMahdavi1391/VR/contents/files';
-const RAW='https://raw.githubusercontent.com/MHMahdavi1391/VR/main/files/';
+const FILES_API='https://api.github.com/repos/Frame-Industries/apps/contents/files';
+const RAW='https://raw.githubusercontent.com/Frame-Industries/apps/main/files/';
 const I18N={
- fa:{title:'کتابخانه واقعیت مجازی',lead:'ابزارها و فایل‌های کاربردی برای Meta Quest و اندروید.',hub:'هاب FRAME',brand:'کتابخانه رسمی',search:'جستجو در کتابخانه',count:'فایل',loading:'در حال بارگذاری کتابخانه…',empty:'فایلی با این مشخصات پیدا نشد.',error:'بارگذاری کتابخانه ناموفق بود.',get:'دانلود',size:'حجم',format:'فرمت',library:'کتابخانه',hint:'ابزارها و دریافت‌ها'},
- en:{title:'Virtual Reality Library',lead:'Tools and useful downloads for Meta Quest and Android.',hub:'FRAME Hub',brand:'Official library',search:'Search the library',count:'files',loading:'Loading library…',empty:'No matching files found.',error:'The library could not be loaded.',get:'Download',size:'Size',format:'Format',library:'Library',hint:'Tools and downloads'},
- fr:{title:'Bibliothèque de réalité virtuelle',lead:'Outils et téléchargements utiles pour Meta Quest et Android.',hub:'Portail FRAME',brand:'Bibliothèque officielle',search:'Rechercher dans la bibliothèque',count:'fichiers',loading:'Chargement…',empty:'Aucun fichier correspondant.',error:'Impossible de charger la bibliothèque.',get:'Télécharger',size:'Taille',format:'Format',library:'Bibliothèque',hint:'Outils et téléchargements'},
- ru:{title:'Библиотека виртуальной реальности',lead:'Инструменты и полезные файлы для Meta Quest и Android.',hub:'Портал FRAME',brand:'Официальная библиотека',search:'Поиск в библиотеке',count:'файлов',loading:'Загрузка библиотеки…',empty:'Подходящие файлы не найдены.',error:'Не удалось загрузить библиотеку.',get:'Скачать',size:'Размер',format:'Формат',library:'Библиотека',hint:'Инструменты и загрузки'}
+ fa:{title:'بازار اپلیکیشن‌ها',lead:'برنامه‌ها، ابزارها و محصولات نرم‌افزاری Frame Industries.',hub:'هاب FRAME',brand:'بازار رسمی Frame',search:'جستجو در کتابخانه',count:'فایل',loading:'در حال بارگذاری کتابخانه…',empty:'فایلی با این مشخصات پیدا نشد.',error:'بارگذاری کتابخانه ناموفق بود.',get:'دانلود',size:'حجم',format:'فرمت',library:'کتابخانه',hint:'ابزارها و دریافت‌ها'},
+ en:{title:'Apps Marketplace',lead:'Tools and useful downloads for Meta Quest and Android.',hub:'Frame Hub',brand:'Official marketplace',search:'Search the library',count:'files',loading:'Loading library…',empty:'No matching files found.',error:'The library could not be loaded.',get:'Download',size:'Size',format:'Format',library:'Library',hint:'Tools and downloads'},
+ fr:{title:'Marché des applications',lead:'Applications, outils et logiciels officiels de Frame Industries.',hub:'Portail FRAME',brand:'Bibliothèque officielle',search:'Rechercher dans la bibliothèque',count:'fichiers',loading:'Chargement…',empty:'Aucun fichier correspondant.',error:'Impossible de charger la bibliothèque.',get:'Télécharger',size:'Taille',format:'Format',library:'Bibliothèque',hint:'Outils et téléchargements'},
+ ru:{title:'Каталог приложений',lead:'Официальные приложения и инструменты Frame Industries.',hub:'Портал FRAME',brand:'Официальная библиотека',search:'Поиск в библиотеке',count:'файлов',loading:'Загрузка библиотеки…',empty:'Подходящие файлы не найдены.',error:'Не удалось загрузить библиотеку.',get:'Скачать',size:'Размер',format:'Формат',library:'Библиотека',hint:'Инструменты и загрузки'}
 };
 const LANGS=Object.keys(I18N);
 const browserLang=(navigator.languages||[navigator.language||'en']).map(v=>String(v).toLowerCase().split('-')[0]).find(v=>LANGS.includes(v))||'en';
@@ -17,7 +17,7 @@ function formatSize(bytes){if(!Number.isFinite(bytes))return '';const units=['B'
 function fileType(name){const ext=(name.split('.').pop()||'file').toLowerCase();const icons={apk:'fa-brands fa-android',exe:'fa-brands fa-windows',zip:'fa-solid fa-file-zipper',rar:'fa-solid fa-file-zipper',pdf:'fa-solid fa-file-pdf',json:'fa-solid fa-code',msi:'fa-brands fa-windows'};return {ext,icon:icons[ext]||'fa-regular fa-file',className:['apk','exe','zip','rar'].includes(ext)?ext:''};}
 function safeDownload(file){const candidate=file.download_url||(RAW+encodeURIComponent(file.name));try{const url=new URL(candidate,location.href);return url.protocol==='https:'&&(url.hostname==='raw.githubusercontent.com'||url.hostname==='github.com')?url.href:'#';}catch(_){return '#';}}
 function render(){
- const d=t();document.documentElement.lang=STATE.lang;document.documentElement.dir=STATE.lang==='fa'?'rtl':'ltr';document.title=d.title+' | FRAME VR';
+ const d=t();document.documentElement.lang=STATE.lang;document.documentElement.dir=STATE.lang==='fa'?'rtl':'ltr';document.title=d.title+' | Frame Apps';
  $('t-title').textContent=d.title;$('t-lead').textContent=d.lead;$('t-hub').textContent=d.hub;$('brand-sub').textContent=d.brand;$('search').placeholder=d.search;$('search').setAttribute('aria-label',d.search);$('library-label').textContent=d.library;$('library-hint').textContent=d.hint;
  const select=$('languageSelect');if(select)select.value=manual||'auto';
  const items=STATE.files.filter(f=>!['README.txt','.gitkeep'].includes(f.name)).filter(f=>(f.name+' '+f.name.split('.').pop()).toLowerCase().includes(STATE.q.trim().toLowerCase()));
@@ -32,7 +32,7 @@ function render(){
   article.append(icon,details,link);grid.append(article);
  });
 }
-async function loadFiles(){try{const response=await fetch(FILES_API,{headers:{Accept:'application/vnd.github+json'}});if(!response.ok)throw new Error('HTTP '+response.status);const data=await response.json();STATE.files=Array.isArray(data)?data.filter(x=>x.type==='file'):[];render();}catch(error){console.error('FRAME VR library:',error);$('grid').textContent=t().error;}}
+async function loadFiles(){try{const response=await fetch(FILES_API,{headers:{Accept:'application/vnd.github+json'}});if(!response.ok)throw new Error('HTTP '+response.status);const data=await response.json();STATE.files=Array.isArray(data)?data.filter(x=>x.type==='file'):[];render();}catch(error){console.error('Frame Apps library:',error);$('grid').textContent=t().error;}}
 $('languageSelect').addEventListener('change',()=>{const value=$('languageSelect').value;manual=value==='auto'?'':value;try{if(manual)localStorage.setItem('frame-language',manual);else localStorage.removeItem('frame-language');}catch(_){}STATE.lang=manual||browserLang;render();});
 $('search').addEventListener('input',event=>{STATE.q=event.target.value||'';render();});
 render();loadFiles();
