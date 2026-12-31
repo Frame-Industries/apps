@@ -46,6 +46,7 @@ Each product folder is discovered automatically through the GitHub Contents API.
 - `category`: optional category
 - `downloadUrl`: direct HTTPS download or GitHub Release asset URL
 - `featured`: show in homepage slider when true
+- `releaseDate`: optional date string (`YYYY-MM-DD`) used to sort new arrivals
 - `template`: keep true in starter folders so they stay hidden
 - `icon`: icon filename (default `icon.svg`)
 - `banner`: horizontal banner filename (default `images/banner.svg`)
