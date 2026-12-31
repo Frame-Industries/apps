@@ -4,8 +4,8 @@ cd /d "%~dp0"
 title LTC Quest Helper
 echo.
 echo  LTC Quest Helper
-echo  Lumen Technologies Co.
-echo  https://LT-C.iddns.ir
+echo  Frame Industries
+echo  https://frame-industries.github.io/apps/
 echo.
 if not exist "%~dp0adb.exe" (
   echo adb.exe not found in this folder.
