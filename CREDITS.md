@@ -2,11 +2,11 @@
 
 ## Project
 - **LTC VR** and **LTC Quest Helper**
-- Publisher: **Lumen Technologies Co.**
+- Publisher: **Frame Industries** (formerly Lumen Technologies Co.)
 - Author: Mohammad Hosein Mahdavi
-- Website: https://LT-C.iddns.ir
-- Hub: https://LT-C.iddns.ir/VR
-- Pages: https://mhmahdavi1391.github.io/VR/
+- Website: https://frame-industries.github.io/
+- Hub: https://frame-industries.github.io/apps/
+- Pages: https://frame-industries.github.io/apps/
 
 ## License of this repository
 MIT License. Full text: [LICENSE](LICENSE).
