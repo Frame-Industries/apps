@@ -1,0 +1,18 @@
+{
+  "id": "/apps/",
+  "name": "Frame Store",
+  "short_name": "Frame Store",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#f5f7fc",
+  "icons": [
+    {
+      "src": "assets/logo-icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
