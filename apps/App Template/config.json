@@ -1,7 +1,7 @@
 {
-  "title": "Your App Name",
+  "title": "LTC Chat over WiFi",
   "version": "1.0.0",
-  "developer": "Frame Industries",
+  "developer": "Lumen Technologies,
   "platforms": [
     "Android"
   ],
@@ -10,13 +10,13 @@
   "downloadUrl": "",
   "featured": false,
   "releaseDate": "2026-12-31",
-  "template": true,
+  "template": false,
   "icon": "icon.svg",
   "banner": "images/banner.svg",
-  "summary": "A short introduction to your app.",
+  "summary": "chat with your family with no internet over WiFi for free.",
   "tags": [
     "utility",
     "android"
   ],
-  "downloadFile": ""
+  "downloadFile": "files/LTC Central Chat over wifi.apk"
 }
