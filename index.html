@@ -1,34 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="color-scheme" content="dark"><meta name="theme-color" content="#0a0a12">
-  <title>Frame Apps | Software Marketplace</title><meta name="description" content="Frame Apps — the official marketplace for Frame Industries software, apps and tools.">
-  <link rel="canonical" href="https://frame-industries.github.io/apps/"><link rel="icon" href="assets/logo-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="theme.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0d14"><title>Frame Store | Apps & Games</title>
+<meta name="description" content="Discover games, apps and digital tools from Frame Industries.">
+<link rel="canonical" href="https://frame-industries.github.io/apps/"><link rel="icon" href="assets/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="./"><img src="assets/logo-icon.png" alt=""><span><strong>FRAME APPS</strong><small id="brand-sub">Official marketplace</small></span></a>
-    <div class="search-wrap"><i class="fa-solid fa-magnifying-glass"></i><input id="search" type="search" autocomplete="off" aria-label="Search files" placeholder="Search library"></div>
-    <div class="header-actions">
-      <label class="language-control"><span class="sr-only">Language</span><select id="languageSelect" aria-label="Select language"><option value="auto">Auto</option><option value="fa">فارسی</option><option value="en">English</option><option value="fr">Français</option><option value="ru">Русский</option></select></label>
-      <a class="hub-link" href="https://frame-industries.github.io/"><i class="fa-solid fa-arrow-up-right-from-square"></i><span id="t-hub">FRAME Hub</span></a>
-    </div>
-  </header>
-  <main>
-    <section class="intro">
-      <div class="intro-copy"><p class="eyebrow">FRAME / SOFTWARE MARKETPLACE</p><h1 id="t-title">Apps Marketplace</h1><p class="lead" id="t-lead">Official apps, tools and software from Frame Industries.</p></div>
-      <div class="intro-mark"><i class="fa-solid fa-table-cells-large"></i><span>APPS</span></div>
-    </section>
-    <section class="library">
-      <div class="library-heading"><div><h2 id="library-label">Apps</h2><p id="library-hint">Official apps, tools and software</p></div><p class="count" id="result-count"></p></div>
-      <div id="grid" class="list" aria-live="polite"></div>
-    </section>
-  </main>
-  <footer><div class="footer-social"><a href="https://t.me/Frame_TM" target="_blank" rel="noopener noreferrer"><i class="fab fa-telegram"></i> @Frame_TM</a><a href="https://www.instagram.com/frame.industries/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i> frame.industries</a></div><p>© 2026 FRAME Industries · Beyond the Frame</p></footer>
-  <script src="app.js"></script><script src="language-confirm.js"></script>
+<header class="topbar"><a class="brand" href="./" aria-label="Frame Store home"><img src="assets/logo-icon.png" alt=""><span>FRAME <b>STORE</b><small>Beyond the Frame</small></span></a>
+<nav class="main-nav"><a href="#home" data-i18n="home">خانه</a><a href="#games" data-filter="game" data-i18n="games">بازی‌ها</a><a href="#apps" data-filter="app" data-i18n="apps">برنامه‌ها</a></nav>
+<div class="top-actions"><label class="language"><select id="languageSelect" aria-label="Language"><option value="auto">Auto</option><option value="fa">فارسی</option><option value="en">English</option><option value="fr">Français</option><option value="ru">Русский</option></select></label><a class="hub" href="https://frame-industries.github.io/"><i class="fa-solid fa-arrow-up-right-from-square"></i><span data-i18n="hub">Frame Hub</span></a></div></header>
+<main id="home">
+<section class="welcome"><div><p class="eyebrow">FRAME INDUSTRIES / DIGITAL STORE</p><h1 data-i18n="welcome">بازی‌ها و برنامه‌های تازه را کشف کن.</h1><p data-i18n="subtitle">دنیایی از بازی‌ها، ابزارها و تجربه‌های دیجیتال؛ همه در یک جا.</p></div><div class="welcome-mark"><i class="fa-solid fa-gamepad"></i><span>DISCOVER · PLAY · CREATE</span></div></section>
+<section class="hero-slider-section"><div class="section-head"><div><span class="eyebrow" data-i18n="featured">منتخب‌ها</span><h2 data-i18n="featuredTitle">پیشنهادهای ویژه</h2></div><div class="slider-buttons"><button id="slidePrev" aria-label="Previous"><i class="fa-solid fa-chevron-right"></i></button><button id="slideNext" aria-label="Next"><i class="fa-solid fa-chevron-left"></i></button></div></div><div id="heroSlider" class="hero-slider"><div class="slider-loading"></div></div><div id="sliderDots" class="slider-dots"></div></section>
+<section class="discover"><div class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="search" type="search" placeholder="جست‌وجوی نام بازی، برنامه یا سازنده…" autocomplete="off"></div>
+<div class="filter-row" id="filters"><button class="filter active" data-filter="all" data-i18n="all">همه</button><button class="filter" data-filter="game" data-i18n="games">بازی‌ها</button><button class="filter" data-filter="app" data-i18n="apps">برنامه‌ها</button><button class="filter" data-platform="Android">Android</button><button class="filter" data-platform="Windows">Windows</button><button class="filter" data-platform="VR">VR</button><button class="filter" data-platform="Web">Web</button></div></section>
+<section class="catalog-section" id="catalog"><div class="section-head"><div><span class="eyebrow" data-i18n="library">کتابخانه</span><h2 id="catalogTitle" data-i18n="allProducts">همه محصولات</h2></div><span id="resultCount" class="result-count"></span></div><div id="catalogGrid" class="product-grid"></div></section>
+<section class="catalog-section" id="games"><div class="section-head"><div><span class="eyebrow">PLAY</span><h2 data-i18n="games">بازی‌ها</h2></div><button class="text-link" data-filter="game" data-i18n="seeAll">مشاهده همه</button></div><div id="gamesGrid" class="product-grid compact-grid"></div></section>
+<section class="catalog-section" id="apps"><div class="section-head"><div><span class="eyebrow">TOOLS & SOFTWARE</span><h2 data-i18n="apps">برنامه‌ها</h2></div><button class="text-link" data-filter="app" data-i18n="seeAll">مشاهده همه</button></div><div id="appsGrid" class="product-grid compact-grid"></div></section>
+</main>
+<footer><a href="https://frame-industries.github.io/">FRAME INDUSTRIES</a><span>© 2026 · BEYOND THE FRAME</span><div><a href="https://t.me/Frame_TM">Telegram</a><a href="https://www.instagram.com/frame.industries/">Instagram</a></div></footer>
+<div id="detailOverlay" class="detail-overlay" hidden><div class="detail-panel"><button id="closeDetail" class="close-detail" aria-label="Close"><i class="fa-solid fa-xmark"></i></button><div id="detailContent"></div></div></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script><script src="language-confirm.js"></script>
 </body></html>
