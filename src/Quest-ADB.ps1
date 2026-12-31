@@ -68,8 +68,8 @@ hintFiles="جابجایی فایل با خود ADB است تا به MTP خراب
 hintApps="OBB باید به Android/obb/نام‌بسته و Data به Android/data/نام‌بسته برود."
 hintTools="حذف کلید روی خود دستگاه بدون ریشه معمولاً ناموفق است؛ کلید رایانه پاک می‌شود."
 wifiOn="وای‌فای روشن / وصل"; wifiOff="وای‌فای قطع یا بدون IP"
-company="Lumen Technologies Co."
-site="LT-C.iddns.ir"
+company="Frame Industries"
+site="frame-industries.github.io/apps/"
 appMgr="برنامه‌های دستگاه"
 loadNames="خواندن نام نمایشی"
 doUninstall="حذف انتخاب‌شده"
@@ -197,8 +197,8 @@ hintFiles="Transfers use ADB so a broken MTP file manager is not required."
 hintApps="OBB goes to Android/obb/package and Data goes to Android/data/package."
 hintTools="Deleting keys on the device usually needs root. This mainly clears PC keys."
 wifiOn="Wi-Fi on / has IP"; wifiOff="Wi-Fi off or no IP"
-company="Lumen Technologies Co."
-site="LT-C.iddns.ir"
+company="Frame Industries"
+site="frame-industries.github.io/apps/"
 appMgr="Device apps"
 loadNames="Load display names"
 doUninstall="Uninstall selected"
@@ -326,8 +326,8 @@ hintFiles="Файлы идут через ADB, без сломанного MTP."
 hintApps="OBB: Android/obb/пакет. Data: Android/data/пакет."
 hintTools="Удаление ключей на гарнитуре без root обычно не выходит. Чистятся ключи ПК."
 wifiOn="Wi-Fi включен / есть IP"; wifiOff="Wi-Fi выключен или нет IP"
-company="Lumen Technologies Co."
-site="LT-C.iddns.ir"
+company="Frame Industries"
+site="frame-industries.github.io/apps/"
 appMgr="Приложения устройства"
 loadNames="Загрузить имена"
 doUninstall="Удалить выбранное"
@@ -2204,18 +2204,18 @@ $bottom = New-Object Windows.Forms.Panel
 $bottom.Dock="Bottom"; $bottom.Height=42; $bottom.BackColor=$Bg2
 $script:Status = New-Lbl "" 700 20
 $script:Status.Location = [Drawing.Point]::new(8,2)
-$script:LblCo = New-Lbl "Lumen Technologies Co." 260 18
+$script:LblCo = New-Lbl "Frame Industries" 260 18
 $script:LblCo.ForeColor = $Y
 $script:LblCo.Location = [Drawing.Point]::new(8,20)
 $script:LnkSite = New-Object Windows.Forms.LinkLabel
-$script:LnkSite.Text = "https://LT-C.iddns.ir"
+$script:LnkSite.Text = "https://frame-industries.github.io/apps/"
 $script:LnkSite.Location = [Drawing.Point]::new(270,20)
 $script:LnkSite.AutoSize = $true
 $script:LnkSite.LinkColor = $Y
 $script:LnkSite.ActiveLinkColor = [Drawing.Color]::White
 $script:LnkSite.VisitedLinkColor = $Y
 $script:LnkSite.BackColor = $Bg2
-$script:LnkSite.Add_LinkClicked({ Start-Process "https://LT-C.iddns.ir" })
+$script:LnkSite.Add_LinkClicked({ Start-Process "https://frame-industries.github.io/apps/" })
 $bottom.Controls.Add($script:Status)
 $bottom.Controls.Add($script:LblCo)
 $bottom.Controls.Add($script:LnkSite)
