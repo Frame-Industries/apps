@@ -7,7 +7,7 @@
   ],
   "format": "APK",
   "category": "Utility",
-  "downloadUrl": "",
+  "downloadUrl": "http://frame-industries.github.io/apps/files/LTC Central Chat over wifi.apk",
   "featured": false,
   "releaseDate": "2026-12-31",
   "template": false,
@@ -18,5 +18,5 @@
     "utility",
     "android"
   ],
-  "downloadFile": "files/LTC Central Chat over wifi.apk"
+  "downloadFile": ""
 }
