@@ -12,7 +12,7 @@
   "releaseDate": "2026-12-31",
   "template": false,
   "icon": "icon.jpg",
-  "banner": "images/banner.svg",
+  "banner": "images/banner.jpg",
   "summary": "chat with your family with no internet over WiFi for free.",
   "tags": [
     "utility",
