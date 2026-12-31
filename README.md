@@ -6,7 +6,7 @@ Live: https://frame-industries.github.io/apps/
 
 ## Add a new app or game
 
-1. Copy the matching starter folder from `apps/App Template` or `games/Game Template`.
+1. Copy the matching starter folder from `apps/LTC Chat over wifi` or `games/Game Template`.
 2. Rename the copied folder using a short product slug (ASCII letters, numbers and hyphens recommended).
 3. Edit `config.json`, replace `README.md`, and add your images.
 4. Set `"template": false` or remove the `template` property. Templates are hidden from the store.
@@ -17,7 +17,7 @@ Live: https://frame-industries.github.io/apps/
 
 ```
 apps/
-  App Template/
+  LTC Chat over wifi/
     README.md
     config.json
     icon.svg
