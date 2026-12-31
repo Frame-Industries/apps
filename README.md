@@ -1,7 +1,7 @@
-# Lumen Store
+# Frame Apps
 
-Official app store of **Lumen Technologies Co.**
+Official software marketplace of **Frame Industries**.
 
-Live site: https://mhmahdavi1391.github.io/VR/
+Live site: https://frame-industries.github.io/apps/
 
 
