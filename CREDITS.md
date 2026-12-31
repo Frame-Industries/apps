@@ -5,7 +5,7 @@
 - Publisher: **Frame Industries** (formerly Lumen Technologies Co.)
 - Author: Mohammad Hosein Mahdavi
 - Website: https://frame-industries.github.io/
-- Hub: https://frame-industries.github.io/apps/
+- Hub: https://frame-industries.github.io/
 - Pages: https://frame-industries.github.io/apps/
 
 ## License of this repository
