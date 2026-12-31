@@ -1,0 +1,20 @@
+{
+  "title": "Frame Shift",
+  "developer": "Frame Industries",
+  "version": "—",
+  "platforms": [
+    "Windows"
+  ],
+  "format": "—",
+  "category": "Utilities",
+  "summary": "ابزار کمکی تنظیم DNS در ویندوز",
+  "description": "ابزار کمکی تنظیم DNS در ویندوز، ساختهٔ Frame Industries.",
+  "featured": false,
+  "icon": "icon.svg",
+  "banner": "images/banner.svg",
+  "tags": [
+    "Windows",
+    "DNS",
+    "Utility"
+  ]
+}
