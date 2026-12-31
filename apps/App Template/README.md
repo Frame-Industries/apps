@@ -1,16 +1,11 @@
-# Your App Name
+# LTC Central chat over wifi
 
-Write the full description of your application here.
-
-Describe what it does, its main features, requirements and anything users should know before downloading.
+Chat with your family for free over Wi-Fi, create groups, use a pager feature, and quickly share files and text.
 
 ## Features
-- Feature one
-- Feature two
+- free
+- offline
 
 ## Requirements
-Add operating system and device requirements here.
+android 8 or later
 
-## Download file
-
-For a local download, create a `downloads` folder beside `config.json` and place your file there. Set `downloadFile` in `config.json` to a relative path, e.g. `downloads/MyGame.zip`. Leave `downloadUrl` empty. The local file takes priority. For large files, leave `downloadFile` empty and set `downloadUrl` to the direct GitHub Release asset URL instead. Set `template` to `false` in your copied product folder to publish it.
